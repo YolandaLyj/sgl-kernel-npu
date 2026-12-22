@@ -1,0 +1,21 @@
+python/sgl_kernel_npu/sgl_kernel_npu/implementation/triton/mamba/mamba_state_update.py
+  s_453bbd69c1b9b4::t_c3d9160e195acf 62-64,124-129,171,177-178,189,209-212,246-247,277-279,281-287,289,315-316
+tests/python/operators/mamba/test_mamba_state_update.py
+  s_453bbd69c1b9b4::t_19b249ee781fef 73,258-266,275
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "637238bedc7e6b3d21c7cd40186f827aa8ea5bc6",
+  "prompts": {},
+  "sessions": {
+    "s_453bbd69c1b9b4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27da5-5ac9-77d3-b08d-6a716f79b9c8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YolandaLyj <28000088+YolandaLyj@users.noreply.github.com>"
+    }
+  }
+}
