@@ -1,0 +1,19 @@
+tests/python/operators/mamba/test_causal_conv1d.py
+  s_453bbd69c1b9b4::t_a4695774c95c80 523-524,542,547-550,565
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6a855f9d323a588b92901302f734130150993e2b",
+  "prompts": {},
+  "sessions": {
+    "s_453bbd69c1b9b4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27da5-5ac9-77d3-b08d-6a716f79b9c8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YolandaLyj <28000088+YolandaLyj@users.noreply.github.com>"
+    }
+  }
+}
