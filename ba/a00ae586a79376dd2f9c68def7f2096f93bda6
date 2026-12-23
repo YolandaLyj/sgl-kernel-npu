@@ -1,0 +1,39 @@
+docs/api/en/operators/mamba/causal_conv1d.md
+  s_453bbd69c1b9b4::t_959d2eedffaa24 53,95-96
+python/sgl_kernel_npu/sgl_kernel_npu/implementation/torch_native/mamba/causal_conv1d.py
+  s_453bbd69c1b9b4::t_959d2eedffaa24 55,58-65,102-103
+tests/python/operators/mamba/test_causal_conv1d.py
+  s_453bbd69c1b9b4::t_959d2eedffaa24 515-560
+docs/api/zh/operators/mamba/causal_conv1d.md
+  s_453bbd69c1b9b4::t_959d2eedffaa24 51,87-88
+python/sgl_kernel_npu/sgl_kernel_npu/operators/mamba/causal_conv1d.py
+  s_453bbd69c1b9b4::t_959d2eedffaa24 124-126,168-170
+csrc/mamba/causal_conv1d/op_host/causal_conv1d_def.cpp
+  s_453bbd69c1b9b4::t_c20a90f35fce3f 41
+csrc/mamba/causal_conv1d/op_host/causal_conv1d_tiling.cpp
+  s_453bbd69c1b9b4::t_cba009683ceb14 258-264
+csrc/mamba/causal_conv1d/op_kernel/causal_conv1d.h
+  s_453bbd69c1b9b4::t_744a5a1ad7b937 365,724
+csrc/mamba/causal_conv1d/op_kernel/causal_conv1d_fn_tasks.h
+  s_453bbd69c1b9b4::t_9a0048befd1209 111,214
+csrc/mamba/causal_conv1d/op_kernel/causal_conv1d_tiling_data.h
+  s_453bbd69c1b9b4::t_15b4de929a38cd 45
+csrc/mamba/causal_conv1d/torch_adapter.cpp
+  s_453bbd69c1b9b4::t_233dbebc5ec634 70-76,82,127-129,141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "baa00ae586a79376dd2f9c68def7f2096f93bda6",
+  "prompts": {},
+  "sessions": {
+    "s_453bbd69c1b9b4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27da5-5ac9-77d3-b08d-6a716f79b9c8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YolandaLyj <28000088+YolandaLyj@users.noreply.github.com>"
+    }
+  }
+}
