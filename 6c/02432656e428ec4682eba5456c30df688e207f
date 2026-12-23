@@ -1,0 +1,63 @@
+python/sgl_kernel_npu/sgl_kernel_npu/operators/mamba/causal_conv1d.py
+  s_453bbd69c1b9b4::t_0c01ebb4f994b9 122-123,167-169
+python/sgl_kernel_npu/sgl_kernel_npu/implementation/triton/attention/gdn/fused_gdn_gating.py
+  s_453bbd69c1b9b4::t_9ed5e8c9fd824b 1,110
+  s_453bbd69c1b9b4::t_56e9f7fe8d99e6 111-112
+  s_453bbd69c1b9b4::t_0c01ebb4f994b9 32-33,64-69,98-99,150-151
+python/sgl_kernel_npu/sgl_kernel_npu/operators/attention/gdn/fused_gdn_gating.py
+  s_453bbd69c1b9b4::t_0c01ebb4f994b9 39
+tests/python/operators/norm/test_layer_norm_fwd.py
+  s_453bbd69c1b9b4::t_036e9f3b9c0722 232-233,235-247
+  s_453bbd69c1b9b4::t_9ed5e8c9fd824b 234
+python/sgl_kernel_npu/sgl_kernel_npu/operators/norm/layer_norm_fwd.py
+  s_453bbd69c1b9b4::t_0c01ebb4f994b9 115,131-134,166
+tests/python/operators/attention/gdn/test_fused_gdn_gating.py
+  s_453bbd69c1b9b4::t_036e9f3b9c0722 96-97,99-107
+  s_453bbd69c1b9b4::t_9ed5e8c9fd824b 98
+python/sgl_kernel_npu/sgl_kernel_npu/implementation/triton/norm/layer_norm_fwd.py
+  s_453bbd69c1b9b4::t_0c01ebb4f994b9 27-28,74,79-81,186,188
+  s_453bbd69c1b9b4::t_56e9f7fe8d99e6 75-78,166-170,187
+tests/python/operators/mamba/test_causal_conv1d.py
+  s_453bbd69c1b9b4::t_9ed5e8c9fd824b 526-534
+  s_453bbd69c1b9b4::t_036e9f3b9c0722 515-525,535-545
+csrc/mamba/causal_conv1d/op_host/causal_conv1d_def.cpp
+  s_453bbd69c1b9b4::t_f9a3f21089a960 41
+csrc/mamba/causal_conv1d/op_host/causal_conv1d_tiling.cpp
+  s_453bbd69c1b9b4::t_eb43f3a0e58f45 258-262
+csrc/mamba/causal_conv1d/op_kernel/causal_conv1d.h
+  s_453bbd69c1b9b4::t_f406d9254089b9 380,417-418,660-661,798,811-812
+csrc/mamba/causal_conv1d/op_kernel/causal_conv1d_fn_tasks.h
+  s_453bbd69c1b9b4::t_868da184a566e4 113,120-121,153
+csrc/mamba/causal_conv1d/op_kernel/causal_conv1d_tiling_data.h
+  s_453bbd69c1b9b4::t_12d0674dbba3f5 38
+csrc/mamba/causal_conv1d/torch_adapter.cpp
+  s_453bbd69c1b9b4::t_d284d34c6b9ff4 68-72,108,122-123,135-138
+docs/api/en/operators/attention/gdn/fused_gdn_gating.md
+  s_453bbd69c1b9b4::t_2b30d2b232f2bb 59-60,68,83
+docs/api/en/operators/mamba/causal_conv1d.md
+  s_453bbd69c1b9b4::t_d5b31f89300e36 51,95
+docs/api/en/operators/norm/layer_norm_fwd.md
+  s_453bbd69c1b9b4::t_339e74f3a66e01 63
+docs/api/zh/operators/attention/gdn/fused_gdn_gating.md
+  s_453bbd69c1b9b4::t_866dcdbc85512e 56-57,65,78
+docs/api/zh/operators/mamba/causal_conv1d.md
+  s_453bbd69c1b9b4::t_b3a6294603b3d7 49,87
+docs/api/zh/operators/norm/layer_norm_fwd.md
+  s_453bbd69c1b9b4::t_ef7f1f849a342e 63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6c02432656e428ec4682eba5456c30df688e207f",
+  "prompts": {},
+  "sessions": {
+    "s_453bbd69c1b9b4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27da5-5ac9-77d3-b08d-6a716f79b9c8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YolandaLyj <28000088+YolandaLyj@users.noreply.github.com>"
+    }
+  }
+}
